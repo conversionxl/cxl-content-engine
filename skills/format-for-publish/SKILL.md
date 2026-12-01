@@ -31,6 +31,15 @@ key-takeaways block near the top, real tables for comparisons (not images of tab
 a concise FAQ where it fits the topic. Offer to add structured-data hints (FAQ or article
 markup) if the user's CMS supports them. Do not stuff or over-format: clarity is the goal.
 
+### Check the layout before it leaves
+
+The final copy keeps the layout rules from the `draft` skill: an intro of two paragraphs and
+about 80 words at most, paragraphs of two to three sentences, never more than two paragraphs in a row without a heading, list,
+table, image or quote, and tables of two columns (three only when every cell is a few words).
+Images count as a break only once they are placed in the copy, so place them before you count.
+Apply any heading rule in `brand-and-voice.md` (for example bold H2s and H3s) when you map
+headings to the CMS.
+
 ### If a CMS is connected (`status: connected`)
 
 Use the connected CMS (WordPress, Webflow, or another via its MCP or API) to create the

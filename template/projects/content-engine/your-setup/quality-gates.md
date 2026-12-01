@@ -8,7 +8,7 @@
 ## How a gate works
 
 1. **Claude scores every row** pass, partly or fail, with the line of evidence it used. If you use another model in place of Claude, that model does this step.
-2. **Code checks run.** Things a model counts badly are counted: em dashes, avoided words, slide and subject length.
+2. **Code checks run.** Things a model counts badly are counted: em dashes, avoided words, slide and subject length, and on an article its layout (intro length, paragraph length, paragraphs in a row, table columns).
 3. **A decision model answers the same rows, if you switched one on.** Jev (TypeSafe) or Clef (Cloudflare) returns a probability per row. It is a second opinion. It never changes Claude's score and never approves anything.
 4. **One result, in plain words:** Ready, Needs a look or Needs fixing, with what to fix and where.
 5. **You decide, every time:** approve and carry on, update and check again, or stop. A gate never moves the work on by itself, and the piece carries a status line saying which of these happened.
