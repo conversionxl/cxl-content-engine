@@ -15,6 +15,14 @@ overwrites a file, and prints where the engine folder is and whether personalisa
 - If `.claude/folders.json` exists, every `projects/content-engine/...` path in this command and
   in the skills it invokes is read and written under the engine folder the script printed.
 
+## Then, read the living context
+
+Unless this is an example run, invoke the `living-context` skill before anything else. It
+reads the brand brain (ICP, positioning and messaging, voice, vocabulary), the personal OS
+(`CLAUDE.md`, memory, recent daily logs) and the active campaigns, and saves a short context
+note. Every skill below reads that note first. If the piece fits a live campaign, the
+campaign's offer is its one call to action.
+
 ## Example mode
 
 If the first word of the input is `example`, this run is on **Acme Deals**, a fictional brand

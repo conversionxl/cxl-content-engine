@@ -11,6 +11,9 @@ spots are all decided. Your job is to render them in the user's voice.
 ## Input
 
 - Annotated outline: `projects/content-engine/content/4-outlines-annotated/{slug}.md`
+- The context note, if there is one: `projects/content-engine/content/0-context/{slug}.md`
+  (reader, message, voice, the campaign this piece is tied to, and the rules that apply). Where
+  it and `brand-and-voice.md` disagree, the note wins: it was read from the brand brain today.
 - The user's voice: `projects/content-engine/your-setup/brand-and-voice.md` AND, more importantly, the actual
   articles in `projects/content-engine/your-setup/voice-examples/`.
 
@@ -46,6 +49,22 @@ moves. The examples outrank the written rules when the two disagree.
   nuance. Clean, extractable passages are what get pulled into ChatGPT, Perplexity, and AI
   Overviews.
 
+## Lay it out for a phone
+
+Most readers meet the article on a phone, and a wall of text loses them. Four layout rules:
+
+- **Short intro.** No more than two paragraphs and about 80 words before the first heading:
+  the answer, then what the article covers. Background and "why other articles fall short"
+  belong in a section, or nowhere.
+- **Never more than two paragraphs in a row.** After two, the next thing is a heading, a
+  list, a table, an image or a quote. Three in a row means one of them should become a list,
+  gain a subheading, or be cut.
+- **Tables have two columns.** A third column is fine only when every cell in the table is a
+  few words. Fold a short column into its neighbour ("**n8n.** Same steps every week")
+  rather than squeezing three columns of sentences onto a phone screen.
+- **Headings stand out.** Every H2 and H3 is a real heading, never a bold paragraph. If
+  `brand-and-voice.md` says headings are bold on the user's site, write them that way.
+
 ## The "average of the internet" test
 
 Before finishing, ask: could the reader get this same article by typing a one-line prompt
@@ -57,6 +76,8 @@ something only this user could say.
 ## Hard rules
 
 - Never use em dashes. Use a comma, full stop, or colon.
+- Never leave more than two paragraphs in a row without a heading, list, table, image or
+  quote between them.
 - Apply every rule and avoided-word from `projects/content-engine/your-setup/brand-and-voice.md`.
 
 ## Output
