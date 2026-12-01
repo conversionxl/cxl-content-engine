@@ -62,7 +62,8 @@ Count, do not judge. Use the shell:
   words), inside a code span, or in the proper name of a product or page does not count.
   List those under "ignored" so the person can see them, and do not fail the check on them.
 - **Layout, on the draft gate:** count the paragraphs between one heading, list, table, image
-  or quote and the next, and fail on any run of three or more. Count the words before the
+  or quote and the next, and fail on any run of three or more. Count the sentences in every
+  paragraph and fail a paragraph of more than three. Count the words before the
   first heading and fail above 80, or above two paragraphs. Count the columns of every table
   and fail a table of three or more columns that has a cell longer than four words. Name the
   place of each failure.

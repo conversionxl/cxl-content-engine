@@ -51,11 +51,14 @@ moves. The examples outrank the written rules when the two disagree.
 
 ## Lay it out for a phone
 
-Most readers meet the article on a phone, and a wall of text loses them. Four layout rules:
+Most readers meet the article on a phone, and a wall of text loses them. Five layout rules:
 
 - **Short intro.** No more than two paragraphs and about 80 words before the first heading:
   the answer, then what the article covers. Background and "why other articles fall short"
   belong in a section, or nowhere.
+- **Short paragraphs.** Two to three sentences each, and punchy. A paragraph of four or more
+  sentences is split, turned into a list, or cut. A long block of stacked clauses reads as
+  machine-written and gets skipped.
 - **Never more than two paragraphs in a row.** After two, the next thing is a heading, a
   list, a table, an image or a quote. Three in a row means one of them should become a list,
   gain a subheading, or be cut.
@@ -76,6 +79,7 @@ something only this user could say.
 ## Hard rules
 
 - Never use em dashes. Use a comma, full stop, or colon.
+- Never write a paragraph of more than three sentences.
 - Never leave more than two paragraphs in a row without a heading, list, table, image or
   quote between them.
 - Apply every rule and avoided-word from `projects/content-engine/your-setup/brand-and-voice.md`.

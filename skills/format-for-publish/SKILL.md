@@ -34,7 +34,7 @@ markup) if the user's CMS supports them. Do not stuff or over-format: clarity is
 ### Check the layout before it leaves
 
 The final copy keeps the layout rules from the `draft` skill: an intro of two paragraphs and
-about 80 words at most, never more than two paragraphs in a row without a heading, list,
+about 80 words at most, paragraphs of two to three sentences, never more than two paragraphs in a row without a heading, list,
 table, image or quote, and tables of two columns (three only when every cell is a few words).
 Images count as a break only once they are placed in the copy, so place them before you count.
 Apply any heading rule in `brand-and-voice.md` (for example bold H2s and H3s) when you map

@@ -42,7 +42,7 @@ Never say the piece matches examples you did not read.
 - Match the user's voice from their examples.
 - Never use em dashes. Never add an unsourced stat.
 - Apply the layout rules in the `draft` skill ("Lay it out for a phone") to every section
-  you write or touch: a short intro, never more than two paragraphs in a row, two-column
+  you write or touch: a short intro, paragraphs of two to three sentences, never more than two paragraphs in a row, two-column
   tables. Where the original breaks them, propose the fix in the preview instead of leaving it.
 
 ## Output
